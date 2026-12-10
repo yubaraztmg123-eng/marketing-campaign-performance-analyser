@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+main. backup.py
+main_backup.py
